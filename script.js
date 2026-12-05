@@ -1,6 +1,8 @@
 // Theme Toggle
 function toggleTheme() {
-  document.body.classList.toggle('light-mode');
+  const light = document.body.classList.toggle('light-mode');
+  const btn = document.querySelector('.theme-btn');
+  if (btn) btn.textContent = light ? '☀️' : '🌙';
 }
 
 // Smooth Navigation
@@ -12,15 +14,23 @@ document.querySelectorAll('.nav-links a').forEach(link => {
   });
 });
 
-// Send Message
-function sendMessage() {
-  const name = document.querySelector('input[type="text"]').value;
-  if (name.trim()) {
-    alert(`Thanks for reaching out, ${name}! I'll get back to you soon. 🚀`);
-    document.querySelector('.contact-form').reset();
-  } else {
-    alert('Please tell me your name first! 😊');
-  }
+// Send Message (opens the visitor's email app with the message pre-filled)
+const CONTACT_EMAIL = 'rukianekesa457@gmail.com';
+
+const contactForm = document.getElementById('contactForm');
+if (contactForm) {
+  contactForm.addEventListener('submit', function (e) {
+    e.preventDefault();
+    const name = document.getElementById('cName').value.trim();
+    const email = document.getElementById('cEmail').value.trim();
+    const message = document.getElementById('cMessage').value.trim();
+    if (!name || !email || !message) return;
+
+    const subject = encodeURIComponent('Portfolio message from ' + name);
+    const body = encodeURIComponent('Name: ' + name + '\nEmail: ' + email + '\n\n' + message);
+    window.location.href = 'mailto:' + CONTACT_EMAIL + '?subject=' + subject + '&body=' + body;
+    contactForm.reset();
+  });
 }
 
 // Fun Facts Easter Egg

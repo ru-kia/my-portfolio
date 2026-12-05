@@ -39,9 +39,9 @@
       <a href="Rukia_Nekesa_CV.pdf" download class="btn btn-secondary">Download CV ↓</a>
     </div>
     <div class="social-links">
-      <a href="https://github.com" target="_blank">🐙</a>
+      <a href="https://github.com/ru-kia" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
       <a href="https://linkedin.com" target="_blank">💼</a>
-      <a href="mailto:rukiaharvey@gmail.com">✉️</a>
+      <a href="mailto:rukianekesa457@gmail.com">✉️</a>
     </div>
   </div>
   <div class="hero-image">
@@ -143,16 +143,71 @@
 <section id="projects" class="projects">
   <div class="section-title">My Work</div>
   <h2>Things I've Built</h2>
-  
-  <div class="project-card">
-    <h3>⚽ Sports Management System</h3>
-    <p>A computerized system for managing sports equipment, captains, and issuance records. Built with PHP & MySQL, featuring real-time tracking and automated status detection. This project demonstrates my full-stack capabilities.</p>
-    <div class="project-tags">
-      <span class="tag">PHP</span>
-      <span class="tag">MySQL</span>
-      <span class="tag">JavaScript</span>
-      <span class="tag">HTML/CSS</span>
-      <span class="tag">System Design</span>
+
+  <div class="projects-grid">
+    <div class="project-card">
+      <h3>⚽ Sports Management System</h3>
+      <p>A computerized system for managing sports equipment, captains, and issuance records. Built with PHP &amp; MySQL, featuring real-time tracking and automated status detection. This project demonstrates my full-stack capabilities.</p>
+      <div class="project-tags">
+        <span class="tag">PHP</span>
+        <span class="tag">MySQL</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">HTML/CSS</span>
+        <span class="tag">System Design</span>
+      </div>
+    </div>
+    <div class="project-card">
+      <h3>🧭 The Decision Lab</h3>
+      <p>A decision-support tool that turns a tough choice into a clear, ranked comparison. Add up to 5 options, weigh up to 8 criteria, rate each option and get charts and plain-English insights. Decisions are saved privately in the browser, with no sign-up needed.</p>
+      <div class="project-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">Local Storage</span>
+      </div>
+      <div class="project-links">
+        <a class="plink plink-primary" href="https://ru-kia.github.io/Decision-Lab/" target="_blank" rel="noopener">Live site ↗</a>
+        <a class="plink" href="https://github.com/ru-kia/Decision-Lab" target="_blank" rel="noopener">View code</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <h3>📍 LocalSpot</h3>
+      <p>A guide to places where you can have fun or grab a bite in Naivasha, Nairobi and Kiambu, from restaurants and cafés to activities and outdoor spots.</p>
+      <div class="project-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+      </div>
+      <div class="project-links">
+        <a class="plink plink-primary" href="https://ru-kia.github.io/Local-Spot/" target="_blank" rel="noopener">Live site ↗</a>
+        <a class="plink" href="https://github.com/ru-kia/Local-Spot" target="_blank" rel="noopener">View code</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <h3>🔍 TRACE — Mystery Investigation Lab</h3>
+      <p>A murder investigation lab where you open case files, examine the evidence and work out who did it. Your progress is saved as you go.</p>
+      <div class="project-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+      </div>
+      <div class="project-links">
+        <a class="plink plink-primary" href="https://ru-kia.github.io/Trace/" target="_blank" rel="noopener">Live site ↗</a>
+        <a class="plink" href="https://github.com/ru-kia/Trace" target="_blank" rel="noopener">View code</a>
+      </div>
+    </div>
+    <div class="project-card">
+      <h3>🌍 African Sports Hub</h3>
+      <p>A website all about African sports: the disciplines, the countries, the communities and the people shaping them. Responsive, with a dark navy theme.</p>
+      <div class="project-tags">
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">JavaScript</span>
+      </div>
+      <div class="project-links">
+        <a class="plink plink-primary" href="https://ru-kia.github.io/Sports-hub/" target="_blank" rel="noopener">Live site ↗</a>
+        <a class="plink" href="https://github.com/ru-kia/Sports-hub" target="_blank" rel="noopener">View code</a>
+      </div>
     </div>
   </div>
 </section>
@@ -225,11 +280,11 @@
     <div class="contact-info">
       <div class="contact-item">
         <div class="contact-icon">✉️</div>
-        <a href="mailto:rukiaharvey@gmail.com">rukiaharvey@gmail.com</a>
+        <a href="mailto:rukianekesa457@gmail.com">rukianekesa457@gmail.com</a>
       </div>
       <div class="contact-item">
         <div class="contact-icon">📍</div>
-        <span>Machakos, Kenya</span>
+        <span>Naivasha, Kenya</span>
       </div>
       <div class="contact-item">
         <div class="contact-icon">💼</div>
@@ -237,30 +292,30 @@
       </div>
       <div class="contact-item">
         <div class="contact-icon">🐙</div>
-        <a href="https://github.com" target="_blank">github.com/rukia-dev</a>
+        <a href="https://github.com/ru-kia" target="_blank" rel="noopener">github.com/ru-kia</a>
       </div>
     </div>
   </div>
 
   <div>
-    <div class="contact-form">
+    <form class="contact-form" id="contactForm">
       <div class="form-group">
-        <label>Your Name</label>
-        <input type="text" placeholder="What's your name?">
+        <label for="cName">Your Name</label>
+        <input type="text" id="cName" placeholder="What's your name?" required>
       </div>
       <div class="form-group">
-        <label>Email</label>
-        <input type="email" placeholder="your@email.com">
+        <label for="cEmail">Email</label>
+        <input type="email" id="cEmail" placeholder="your@email.com" required>
       </div>
       <div class="form-group">
-        <label>Message</label>
-        <textarea placeholder="Tell me something..."></textarea>
+        <label for="cMessage">Message</label>
+        <textarea id="cMessage" placeholder="Tell me something..." required></textarea>
       </div>
       <div class="form-group">
-        <button onclick="sendMessage()">Send Message ✈️</button>
+        <button type="submit">Send Message ✈️</button>
       </div>
-    </div>
-    
+    </form>
+
     <div class="contact-image">
       <img src="images/IMG_20260319_220549_178.webp" alt="Contact">
     </div>
